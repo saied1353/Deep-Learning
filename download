@@ -1,0 +1,6 @@
+data/
+local-config.json
+camera-local.json
+__pycache__/
+*.pt
+.venv/

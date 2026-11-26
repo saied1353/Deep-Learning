@@ -1,0 +1,4 @@
+# Optional camera worker only. Core queue demo uses Python's standard library.
+# These ranges are not a validated camera-environment lockfile.
+ultralytics>=8.3,<9
+opencv-python>=4.10,<5

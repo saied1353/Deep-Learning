@@ -1,0 +1,14 @@
+{
+  "server": "http://127.0.0.1:8080",
+  "desk_id": 1,
+  "source": 0,
+  "camera_key": "",
+  "model": "yolo11n.pt",
+  "tracker": "bytetrack.yaml",
+  "roi": [0.1, 0.05, 0.9, 0.95],
+  "target_anchor": [0.5, 0.5],
+  "confidence": 0.5,
+  "arrival_seconds": 1.0,
+  "departure_seconds": 3.0,
+  "prearrival_release_seconds": 1.0
+}
